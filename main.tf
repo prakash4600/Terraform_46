@@ -8,7 +8,7 @@ terraform {
 backend "azurerm" {
     resource_group_name   = "Terraform"
     storage_account_name  = "fploadteststg"
-    container_name        = focalpointusstate
+    container_name        = "focalpointusstate"
     key                   = "fpjmeter.tfstate"
     access_key            = "lGGhice3zhML/EPQOzhbNg1pH3l3gYlYpHCg6uUFMKpzwBJmjs5MJTbFUwU89ldFAwVgR64AGAH1+AStVuUgZw=="
   }
